@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>
-  <img src="figures/Overall_pipeline.png" width="100%" alt="ICGN Pipeline"><br><br>
+  <img src="figure/Overall_pipeline.png" width="100%" alt="ICGN Pipeline"><br><br>
  Instance-Adaptive Conditioning for Data-Efficient Transferable Targeted Attacks
 </h1>
 
